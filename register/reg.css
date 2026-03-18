@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+}
+
+/* Main Container */
+.one {
+    max-width: 600px;
+    width: 95%;
+    margin: 20px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Header */
+.head {
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.head img {
+    width: 120px;
+    display: block;
+    margin: 10px auto;
+}
+
+/* Title */
+.title {
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+/* Subtext */
+.two {
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+/* Form */
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    font-size: 14px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* Venue */
+.venue {
+    background: #f0f8ff;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 14px;
+    margin: 15px 0;
+}
+
+/* Notes */
+.note {
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.rr {
+    text-align: center;
+    color: red;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #ff6600;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* 🔥 Responsive Design */
+@media (max-width: 480px) {
+    .title {
+        font-size: 18px;
+    }
+
+    .two {
+        font-size: 14px;
+    }
+
+    .head img {
+        width: 100px;
+    }
+
+    input, select {
+        font-size: 13px;
+        padding: 9px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 10px;
+    }
+}
